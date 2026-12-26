@@ -1,3 +1,11 @@
 {
-  "items": []
+  "items": [
+    {
+      "title": "OSI MODEL",
+      "date": "2026-12-26",
+      "tag": "",
+      "body": "OSI MODEL - 7 LAYERS \nAPPLICATION LAYER\nPRESENTATION LAYER\nSESSION LAYER\nTRANSPORT LAYER\nNETWORK LAYER\nDATA LINK LAYER \nPHYSICAL LAYER",
+      "url": ""
+    }
+  ]
 }
